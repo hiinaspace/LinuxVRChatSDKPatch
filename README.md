@@ -9,6 +9,16 @@
 > [!IMPORTANT]
 > Please support this [Canny issue - Add Proton support to the SDK for local tests](https://feedback.vrchat.com/sdk-bug-reports/p/add-proton-support-to-the-sdk-for-local-tests) so that these patches wouldn't be required in the future.
 
+## Unity 6 / SDK 3.11 branch (fork)
+
+The `unity-6000` branch of this fork targets Unity 6000.0 and VRChat SDK
+`^3.11.0-beta.2`. Only package metadata changed. All Harmony targets still
+exist in SDK 3.11.0-beta.2: on Unity 6000.0.67f1, Base patched 3 methods and
+Worlds 1, and a world and an avatar project compiled cleanly. Build & Test
+through Proton has not been exercised on this branch yet. There is no VPM
+listing for it yet; copy the package folders into a project's `Packages/` as
+embedded packages.
+
 ## How to Install
 
 1. [ALCOM][alcom] \[Recommended\]

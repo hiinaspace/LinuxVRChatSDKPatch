@@ -1,14 +1,14 @@
 {
   "name": "befuddledlabs.linuxvrchatsdkpatch-base",
   "displayName": "Linux VRChat SDK Patch Base",
-  "version": "0.3.2",
+  "version": "0.4.0-beta.1",
   "url": "https://github.com/BefuddledLabs/LinuxVRChatSDKPatch",
   "author": {
     "name": "BefuddledLabs"
   },
-  "unity": "2022.3",
+  "unity": "6000.0",
   "description": "Patches the VRChat Base SDK to work properly on Linux.",
   "vpmDependencies": {
-    "com.vrchat.base": "^3.10.6"
+    "com.vrchat.base": "^3.11.0-beta.2"
   }
 }

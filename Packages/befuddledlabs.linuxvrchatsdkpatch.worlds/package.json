@@ -1,15 +1,15 @@
 {
   "name": "befuddledlabs.linuxvrchatsdkpatch-worlds",
   "displayName": "Linux VRChat SDK Patch Worlds",
-  "version": "0.3.2",
+  "version": "0.4.0-beta.1",
   "url": "https://github.com/BefuddledLabs/LinuxVRChatSDKPatch",
   "author": {
     "name": "BefuddledLabs"
   },
-  "unity": "2022.3",
+  "unity": "6000.0",
   "description": "Patches the VRChat Worlds SDK to work properly on Linux.",
   "vpmDependencies": {
-    "com.vrchat.worlds": "^3.10.6",
-    "befuddledlabs.linuxvrchatsdkpatch-base": "0.3.2"
+    "com.vrchat.worlds": "^3.11.0-beta.2",
+    "befuddledlabs.linuxvrchatsdkpatch-base": "0.4.0-beta.1"
   }
 }
